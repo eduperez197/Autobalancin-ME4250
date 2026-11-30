@@ -1,10 +1,10 @@
-# Robot Balancín [NOMBRE DEL ROBOT]: Control de Péndulo Invertido [con temática/estética del proyecto]
+# Robot Autoalancín de dos Ruedas: Policarpo Avendaño
 
 ## Integrantes
-* **Eduardo Pérez**
-* **[Integrante 2]**
-* **[Integrante 3]**
-* **[Integrante 4]**
+* **Ana Fernández Santacruz**
+* **Javier Aravena Sánchez**
+* **Eduardo Pérez Rubio**
+* **Simón Zulueta Sauvalle**
 
 * **Institución:** Universidad de Chile
 * **Facultad:** Facultad de Ciencias Físicas y Matemáticas (FCFM)
@@ -18,7 +18,7 @@
 
   <img width="350" height="320" alt="foto-prototipo" src="[LINK O RUTA DE LA FOTO PRINCIPAL]" />
 
-*Figura 1: [Descripción de la figura: robot balancín ...].*
+*Figura 1: [Descripción de la figura: Robot Autoalancín Policarpo Avendaño].*
 
 ---
 
@@ -36,4 +36,4 @@ Este repositorio contiene la documentación técnica completa, archivos de fabri
 
 ## Descripción del Proyecto
 
-Este proyecto consiste en el diseño, modelado, manufactura y programación de un **robot móvil de dos ruedas paralelas basado en el principio del péndulo invertido**. El robot debe poseer su centro de masa por encima del eje de tracción, por lo que se requiere el uso de un control PID para mantener un ángulo en torno al equilibrio inestable presente en la posición vertical. [Agregar aquí la temática o particularidad del proyecto.]
+Este proyecto consiste en el diseño, modelado, manufactura y programación de un robot móvil de dos ruedas paralelas basado en el principio del péndulo invertido. El robot debe poseer su centro de masa por encima del eje de tracción, por lo que se requiere un control PID para mantener un ángulo en torno al equilibrio inestable presente en la posición vertical. Además, el robot está inspirado en Policarpo Avendaño, personaje de la serie chilena 31 minutos, lo que define su estética.
