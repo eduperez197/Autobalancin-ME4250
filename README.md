@@ -6,17 +6,11 @@
 * **Eduardo Pérez Rubio**
 * **Simón Zulueta Sauvalle**
 
-* **Institución:** Universidad de Chile
-* **Facultad:** Facultad de Ciencias Físicas y Matemáticas (FCFM)
-* **Departamento:** Departamento de Ingeniería Mecánica (DIMEC)
-* **Laboratorio:** LEMUR (Laboratorio de Mecatrónica y Robótica)
-* **Asignatura:** ME4250 Mecatrónica (Semestre 2026-2)
-
 ---
 
 ## Registro Visual del Prototipo
 
-  <img width="350" height="320" alt="foto-prototipo" src="[LINK O RUTA DE LA FOTO PRINCIPAL]" />
+  <img width="350" height="320" alt="foto-prototipo" src="Fotos y Videos/Policarpo.jpg" />
 
 *Figura 1: [Descripción de la figura: Robot Autoalancín Policarpo Avendaño].*
 
@@ -37,3 +31,10 @@ Este repositorio contiene la documentación técnica completa, archivos de fabri
 ## Descripción del Proyecto
 
 Este proyecto consiste en el diseño, modelado, manufactura y programación de un robot móvil de dos ruedas paralelas basado en el principio del péndulo invertido. El robot debe poseer su centro de masa por encima del eje de tracción, por lo que se requiere un control PID para mantener un ángulo en torno al equilibrio inestable presente en la posición vertical. Además, el robot está inspirado en Policarpo Avendaño, personaje de la serie chilena 31 minutos, lo que define su estética.
+
+---
+
+## Curso y agradecimientos
+Este robot fue desarrollado en el curso ME4250 Mecatrónica (semestre 2026-2) del Departamento de Ingeniería Mecánica de la Universidad de Chile.
+
+Agradecemos al Laboratorio de Mecatrónica y Robótica (LEMUR) y al FabLab por el apoyo con herramientas y recursos durante el desarrollo del proyecto.
