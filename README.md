@@ -10,7 +10,7 @@
 
 ## Registro Visual del Prototipo
 
-  <img width="350" height="320" alt="foto-prototipo" src="Fotos y Videos/Policarpo.jpg" />
+  <img width="350" height="320" alt="foto-prototipo" src="Fotos y Videos/Vista Frontal.jpeg" />
 
 *Figura 1: [Descripción de la figura: Robot Autoalancín Policarpo Avendaño].*
 
