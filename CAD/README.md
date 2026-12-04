@@ -2,7 +2,7 @@
 
 Archivos de diseño del robot, modelados en Autodesk Fusion (formato `.f3z`). Todos corresponden a la versión 3 del diseño.
 
-<img width="500" alt="Vista isométrica del CAD del robot" src="./Vista%20isométrica.jpg" />
+<img width="500" alt="Vista isométrica del CAD del robot" src="./Vista isometrica.jpg" />
 
 *Figura: vista isométrica del ensamble del robot.*
 
