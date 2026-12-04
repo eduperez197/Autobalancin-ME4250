@@ -8,7 +8,7 @@ Fabricamos la primera versión en PLA y la pusimos en marcha para probar las con
 
 <img width="350" alt="Estructura en PLA" src="./Estructura%201.jpg" />
 
-[Prueba 1](./Prueba%201.mp4): [qué se probó o qué resultado tuvo]
+https://github.com/user-attachments/assets/80cb35be-c307-40d3-b3ca-3623f45f7300
 
 ## Iteración 2: estructura en acrílico
 
@@ -16,7 +16,7 @@ Hicimos la estructura en acrílico. En esta versión todavía no teníamos el co
 
 <img width="350" alt="Estructura en acrílico" src="./Estructura%202.jpg" />
 
-[Prueba 2](./Prueba%202.mov): [qué se probó o qué resultado tuvo]
+https://github.com/user-attachments/assets/ce5c5538-2e88-4498-97e8-46d63dc429ac
 
 ## Iteración 3: versión final
 
@@ -26,7 +26,7 @@ Para el acabado estético usamos cartón piedra como primera capa sobre los comp
 
 <img width="350" alt="Conexiones electrónicas finales" src="./Conexiones%20final.jpg" />
 
-[Prueba 3](./Prueba%203.mp4): [qué se probó o qué resultado tuvo]
+https://github.com/user-attachments/assets/cbbf0d09-fa2c-41e6-a02b-110604743946
 
 ## Resultado final
 
@@ -35,4 +35,4 @@ Para el acabado estético usamos cartón piedra como primera capa sobre los comp
 
 *Robot terminado, vistas frontal y lateral.*
 
-[Prueba final](./Prueba%20final.mp4): [descripción, por ejemplo "robot manteniéndose en equilibrio"].
+https://github.com/user-attachments/assets/aeea6638-6c8e-4f5b-8aa0-a4d20539230e
